@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>House Price Prediction</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🏠 House Price Prediction</h1>
+
+    <nav>
+        <button onclick="showPage('home')">Home</button>
+        <button onclick="showPage('about')">About</button>
+        <button onclick="showPage('dataset')">Dataset</button>
+        <button onclick="showPage('predict')">Predict</button>
+    </nav>
+</header>
+
+<div id="home" class="page">
+    <h2>Welcome</h2>
+    <p>
+        This project uses Linear Regression to estimate house prices
+        based on area, bedrooms, and bathrooms.
+    </p>
+</div>
+
+<div id="about" class="page">
+    <h2>About the Project</h2>
+    <p>
+        Machine Learning helps predict future values from historical data.
+        In this project, a Linear Regression model is trained to predict
+        house prices.
+    </p>
+
+    <h3>Technologies Used</h3>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li>Scikit-learn</li>
+    </ul>
+</div>
+
+<div id="dataset" class="page">
+    <h2>Dataset Information</h2>
+
+    <table border="1">
+        <tr>
+            <th>Feature</th>
+            <th>Description</th>
+        </tr>
+        <tr>
+            <td>Square Feet</td>
+            <td>Total area of house</td>
+        </tr>
+        <tr>
+            <td>Bedrooms</td>
+            <td>Number of bedrooms</td>
+        </tr>
+        <tr>
+            <td>Bathrooms</td>
+            <td>Number of bathrooms</td>
+        </tr>
+        <tr>
+            <td>Price</td>
+            <td>Target value</td>
+        </tr>
+    </table>
+</div>
+
+<div id="predict" class="page">
+    <h2>Prediction Calculator</h2>
+
+    <input type="number" id="area" placeholder="Square Feet"><br><br>
+    <input type="number" id="bed" placeholder="Bedrooms"><br><br>
+    <input type="number" id="bath" placeholder="Bathrooms"><br><br>
+
+    <button onclick="predictPrice()">
+        Predict Price
+    </button>
+
+    <h3 id="result"></h3>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
