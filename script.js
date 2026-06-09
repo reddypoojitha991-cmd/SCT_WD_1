@@ -1,6 +1,6 @@
-openPage("home");
+showPage("home");
 
-function openPage(name){
+function showPage(page){
 
     let pages=document.getElementsByClassName("page");
 
@@ -8,49 +8,31 @@ function openPage(name){
         pages[i].style.display="none";
     }
 
-    document.getElementById(name).style.display="block";
+    document.getElementById(page).style.display="block";
 }
 
-function predict(){
+function predictPrice(){
 
     let area=document.getElementById("area").value;
     let bed=document.getElementById("bed").value;
     let bath=document.getElementById("bath").value;
 
-    if(area==""||bed==""||bath==""){
-        document.getElementById("answer").innerHTML=
-        "Please enter all values.";
+    if(area=="" || bed=="" || bath==""){
+        document.getElementById("result").innerHTML=
+        "Please enter all details.";
         return;
     }
 
     let price=
-    area*100+
-    bed*60000+
-    bath*35000;
+    (area*120)+
+    (bed*50000)+
+    (bath*30000);
 
-    document.getElementById("answer").innerHTML=
-    "🏡 Estimated Price: ₹ "+
+    document.getElementById("result").innerHTML=
+    "🏠 Estimated House Price : ₹ "+
     Number(price).toLocaleString();
 }
 
-let colors=[
-"#667eea",
-"#ff758c",
-"#43cea2",
-"#fc4a1a"
-];
-
-let i=0;
-
-setInterval(function(){
-
-document.body.style.background=
-colors[i];
-
-i++;
-
-if(i==colors.length){
-    i=0;
+window.onload=function(){
+    alert("Welcome to House Price Prediction Project");
 }
-
-},4000);

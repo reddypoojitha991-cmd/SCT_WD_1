@@ -9,59 +9,91 @@
 <body>
 
 <header>
-    <h1>🏡 House Price Prediction</h1>
-    <p>Machine Learning | Linear Regression</p>
+    <h1>🏠 House Price Prediction</h1>
+    <p>Machine Learning using Linear Regression</p>
 </header>
 
 <nav>
-    <button onclick="openPage('home')">Home</button>
-    <button onclick="openPage('features')">Features</button>
-    <button onclick="openPage('predict')">Predict</button>
-    <button onclick="openPage('faq')">FAQ</button>
+    <button onclick="showPage('home')">Home</button>
+    <button onclick="showPage('about')">About</button>
+    <button onclick="showPage('dataset')">Dataset</button>
+    <button onclick="showPage('predict')">Predict</button>
+    <button onclick="showPage('contact')">Contact</button>
 </nav>
 
 <div id="home" class="page">
     <h2>Welcome</h2>
-    <p>
-        This project predicts house prices using
-        Machine Learning algorithms based on:
-    </p>
+    <div class="card">
+        <p>
+            This project predicts house prices using a Linear Regression
+            model based on:
+        </p>
 
-    <div class="cards">
-        <div class="card">
-            <h3>📏 Area</h3>
-            <p>Square Feet</p>
-        </div>
-
-        <div class="card">
-            <h3>🛏 Bedrooms</h3>
-            <p>Room Count</p>
-        </div>
-
-        <div class="card">
-            <h3>🛁 Bathrooms</h3>
-            <p>Bath Count</p>
-        </div>
+        <ul>
+            <li>📏 Square Feet</li>
+            <li>🛏 Number of Bedrooms</li>
+            <li>🛁 Number of Bathrooms</li>
+        </ul>
     </div>
 </div>
 
-<div id="features" class="page">
+<div id="about" class="page">
+    <h2>About Project</h2>
 
-    <h2>Project Features</h2>
+    <div class="card">
+        <p>
+            House Price Prediction is a Machine Learning project
+            that estimates the cost of a house using historical
+            housing data.
+        </p>
 
-    <ul>
-        <li>✔ Linear Regression Model</li>
-        <li>✔ Data Analysis</li>
-        <li>✔ Price Estimation</li>
-        <li>✔ User Friendly Interface</li>
-        <li>✔ Fast Prediction</li>
-    </ul>
+        <h3>Technologies Used</h3>
 
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+            <li>Scikit-Learn</li>
+        </ul>
+    </div>
+</div>
+
+<div id="dataset" class="page">
+    <h2>Dataset</h2>
+
+    <table>
+        <tr>
+            <th>Feature</th>
+            <th>Description</th>
+        </tr>
+
+        <tr>
+            <td>Square Feet</td>
+            <td>House Area</td>
+        </tr>
+
+        <tr>
+            <td>Bedrooms</td>
+            <td>Total Bedrooms</td>
+        </tr>
+
+        <tr>
+            <td>Bathrooms</td>
+            <td>Total Bathrooms</td>
+        </tr>
+
+        <tr>
+            <td>Price</td>
+            <td>Target Variable</td>
+        </tr>
+
+    </table>
 </div>
 
 <div id="predict" class="page">
 
-    <h2>Predict House Price</h2>
+    <h2>Price Calculator</h2>
 
     <input type="number" id="area" placeholder="Square Feet"><br>
 
@@ -69,29 +101,26 @@
 
     <input type="number" id="bath" placeholder="Bathrooms"><br>
 
-    <button onclick="predict()">Calculate</button>
+    <button onclick="predictPrice()">Predict</button>
 
-    <h3 id="answer"></h3>
+    <h3 id="result"></h3>
 
 </div>
 
-<div id="faq" class="page">
+<div id="contact" class="page">
 
-<h2>Frequently Asked Questions</h2>
+    <h2>Project Information</h2>
 
-<h3>What algorithm is used?</h3>
-<p>Linear Regression.</p>
-
-<h3>Which dataset is used?</h3>
-<p>House Price Dataset.</p>
-
-<h3>What are the input features?</h3>
-<p>Square Feet, Bedrooms and Bathrooms.</p>
+    <div class="card">
+        <p><b>Project :</b> House Price Prediction</p>
+        <p><b>Algorithm :</b> Linear Regression</p>
+        <p><b>Internship :</b> SkillCraft Technology</p>
+    </div>
 
 </div>
 
 <footer>
-    SkillCraft Technology Internship Task 01
+    © 2026 SkillCraft Technology Internship
 </footer>
 
 <script src="script.js"></script>
