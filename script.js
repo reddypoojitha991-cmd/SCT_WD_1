@@ -1,6 +1,6 @@
-showPage("home");
+openPage("home");
 
-function showPage(pageId){
+function openPage(name){
 
     let pages=document.getElementsByClassName("page");
 
@@ -8,23 +8,49 @@ function showPage(pageId){
         pages[i].style.display="none";
     }
 
-    document.getElementById(pageId).style.display="block";
+    document.getElementById(name).style.display="block";
 }
 
-function predictPrice(){
+function predict(){
 
-    let area=parseInt(document.getElementById("area").value);
-    let bed=parseInt(document.getElementById("bed").value);
-    let bath=parseInt(document.getElementById("bath").value);
+    let area=document.getElementById("area").value;
+    let bed=document.getElementById("bed").value;
+    let bath=document.getElementById("bath").value;
 
-    if(!area || !bed || !bath){
-        document.getElementById("result").innerHTML=
-        "Please enter all details.";
+    if(area==""||bed==""||bath==""){
+        document.getElementById("answer").innerHTML=
+        "Please enter all values.";
         return;
     }
 
-    let price=(area*120)+(bed*50000)+(bath*30000);
+    let price=
+    area*100+
+    bed*60000+
+    bath*35000;
 
-    document.getElementById("result").innerHTML=
-    "Estimated House Price: ₹ "+price.toLocaleString();
+    document.getElementById("answer").innerHTML=
+    "🏡 Estimated Price: ₹ "+
+    Number(price).toLocaleString();
 }
+
+let colors=[
+"#667eea",
+"#ff758c",
+"#43cea2",
+"#fc4a1a"
+];
+
+let i=0;
+
+setInterval(function(){
+
+document.body.style.background=
+colors[i];
+
+i++;
+
+if(i==colors.length){
+    i=0;
+}
+
+},4000);

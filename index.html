@@ -1,88 +1,98 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>House Price Prediction</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header>
-    <h1>🏠 House Price Prediction</h1>
-
-    <nav>
-        <button onclick="showPage('home')">Home</button>
-        <button onclick="showPage('about')">About</button>
-        <button onclick="showPage('dataset')">Dataset</button>
-        <button onclick="showPage('predict')">Predict</button>
-    </nav>
+    <h1>🏡 House Price Prediction</h1>
+    <p>Machine Learning | Linear Regression</p>
 </header>
+
+<nav>
+    <button onclick="openPage('home')">Home</button>
+    <button onclick="openPage('features')">Features</button>
+    <button onclick="openPage('predict')">Predict</button>
+    <button onclick="openPage('faq')">FAQ</button>
+</nav>
 
 <div id="home" class="page">
     <h2>Welcome</h2>
     <p>
-        This project uses Linear Regression to estimate house prices
-        based on area, bedrooms, and bathrooms.
+        This project predicts house prices using
+        Machine Learning algorithms based on:
     </p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>📏 Area</h3>
+            <p>Square Feet</p>
+        </div>
+
+        <div class="card">
+            <h3>🛏 Bedrooms</h3>
+            <p>Room Count</p>
+        </div>
+
+        <div class="card">
+            <h3>🛁 Bathrooms</h3>
+            <p>Bath Count</p>
+        </div>
+    </div>
 </div>
 
-<div id="about" class="page">
-    <h2>About the Project</h2>
-    <p>
-        Machine Learning helps predict future values from historical data.
-        In this project, a Linear Regression model is trained to predict
-        house prices.
-    </p>
+<div id="features" class="page">
 
-    <h3>Technologies Used</h3>
+    <h2>Project Features</h2>
+
     <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-        <li>Python</li>
-        <li>Scikit-learn</li>
+        <li>✔ Linear Regression Model</li>
+        <li>✔ Data Analysis</li>
+        <li>✔ Price Estimation</li>
+        <li>✔ User Friendly Interface</li>
+        <li>✔ Fast Prediction</li>
     </ul>
-</div>
 
-<div id="dataset" class="page">
-    <h2>Dataset Information</h2>
-
-    <table border="1">
-        <tr>
-            <th>Feature</th>
-            <th>Description</th>
-        </tr>
-        <tr>
-            <td>Square Feet</td>
-            <td>Total area of house</td>
-        </tr>
-        <tr>
-            <td>Bedrooms</td>
-            <td>Number of bedrooms</td>
-        </tr>
-        <tr>
-            <td>Bathrooms</td>
-            <td>Number of bathrooms</td>
-        </tr>
-        <tr>
-            <td>Price</td>
-            <td>Target value</td>
-        </tr>
-    </table>
 </div>
 
 <div id="predict" class="page">
-    <h2>Prediction Calculator</h2>
 
-    <input type="number" id="area" placeholder="Square Feet"><br><br>
-    <input type="number" id="bed" placeholder="Bedrooms"><br><br>
-    <input type="number" id="bath" placeholder="Bathrooms"><br><br>
+    <h2>Predict House Price</h2>
 
-    <button onclick="predictPrice()">
-        Predict Price
-    </button>
+    <input type="number" id="area" placeholder="Square Feet"><br>
 
-    <h3 id="result"></h3>
+    <input type="number" id="bed" placeholder="Bedrooms"><br>
+
+    <input type="number" id="bath" placeholder="Bathrooms"><br>
+
+    <button onclick="predict()">Calculate</button>
+
+    <h3 id="answer"></h3>
+
 </div>
+
+<div id="faq" class="page">
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>What algorithm is used?</h3>
+<p>Linear Regression.</p>
+
+<h3>Which dataset is used?</h3>
+<p>House Price Dataset.</p>
+
+<h3>What are the input features?</h3>
+<p>Square Feet, Bedrooms and Bathrooms.</p>
+
+</div>
+
+<footer>
+    SkillCraft Technology Internship Task 01
+</footer>
 
 <script src="script.js"></script>
 
